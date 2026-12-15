@@ -1,0 +1,8 @@
+PyQt6>=6.7.0
+mujoco>=3.2.0
+pin>=2.7.0
+opencv-python-headless>=4.10.0
+numpy>=1.26.0
+torch>=2.2.0
+pillow>=10.0.0
+lerobot[feetech]>=0.1.0

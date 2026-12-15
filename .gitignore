@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+camera_*.npz
+free_motion_data.npz
+servo_residual_model.pt
+sabotage_eval_log.csv
+detected_*.json
+datasets/
